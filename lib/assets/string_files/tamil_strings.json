@@ -1,0 +1,79 @@
+{
+
+  "yes_button_text" : "Yes",
+  "no_button_text" : "No",
+  "continue_button_text" : "Continue",
+
+  "login_screen_right_polls_text": "Right Polls",
+  "login_screen_location_allow_description_text": "\uD83D\uDCCD Location access is required.\nPlease enable them\nbefore starting the survey.",
+  "login_screen_for_technical_support_text": "For Technical Support ",
+  "login_screen_click_here_text": "Click Here",
+
+  "login_screen_english_description_text" : "Sorry, you can access the app\nonly when you allow the location.",
+  "login_screen_tamil_description_text" : "❗மன்னிக்கவும், இடத்தை\n அனுமதித்தால் மட்டுமே\n செயலியை பயன்படுத்த\n முடியும்.",
+  "login_screen_contact_support_text" : "Contact Support",
+
+  "otp_screen_description_text" : "Enter 6 Digit OTP Received",
+  "otp_screen_enter_otp_text" : "Enter OTP",
+  "otp_screen_resend_otp_text" : "Resend OTP",
+
+   "welcome_screen_description_text" : "\uD83D\uDD12 தயவுசெய்து\n கீழ்கண்டவற்றை\n உறுதிசெய்க:",
+   "welcome_screen_checkbox_description_text" : "மேற்கண்ட விதிமுறைகளை\nநான் ஒப்புக்கொள்கிறேன்",
+   "welcome_screen_login_button_text" : "Login to App",
+
+  "dasboard_screen_survey_daily_report_text" : "Survey Daily Report",
+  "dasboard_screen_start_survey_text" : "Start Survey",
+
+  "select_survey_screen_select_survey_text" : "Select the Survey",
+
+  "start_survey_title": "வாக்காளர் கருத்துக்கணிப்பு தொடங்குவதற்கு முன் தயவுசெய்து உறுதிபடுத்தவும்:",
+  "accept_terms_label": "மேற்கண்ட விதிமுறைகளை நான் ஒப்புக்கொள்கிறேன்",
+  "start_survey_button": "Start Survey",
+  "instruction_1": "வாக்காளர் அடுத்த 20 நிமிடங்கள் இடையுயிரின்றி பேசும் நேரத்தில் இருக்க வேண்டும்",
+  "instruction_2": "உங்கள் மொபைலை அமைதிப் பயன்முறையில் (silent mode) மாற்றவும்",
+  "instruction_3": "செயலியில் காட்டப்படும் கேள்விகளை மட்டும் கேட்கவும்",
+  "instruction_4": "வாக்காளரின் பதில்களை தடையின்றி கேட்கவும், அழுத்தம் தரக்கூடாது",
+  "instruction_5": "தனிப்பட்ட கருத்துக்களை கூறவோ, உங்கள் எண்ணங்களை தினிக்கவோ வேண்டாம்",
+  "instruction_6": "வாக்காளரின் தகவல்களை ரகசியமாக வைத்திருக்க வேண்டும்",
+  "instruction_7": "சரியாக உள்ள இடத்தில் (location ON) இருக்கவும்",
+  "instruction_8": "வாக்காளர் விருப்பமின்றி பேசாமல் இருப்பின், கணிப்பை தவிர்க்கவும்",
+  "instruction_9": "சந்தேகங்கள் இருந்தால், மேலாளரை தொடர்புகொள்ளவும்",
+
+  "verify_pin_location": "பின் (Pin) சரியான இடத்தில் உள்ளதா என்பதை உறுதிசெய்யவும்",
+  "google_map_label": "Google Map with Pinned Location",
+  "location_verified_success": "இடம் வெற்றிகரமாக உறுதிப்படுத்தப்பட்டது",
+  "continue_survey_prompt": "கருத்துக்கணிப்பை தொடருங்கள்",
+
+  "question_1": "எங்கள் சேவையில் நீங்கள் திருப்தியடைவீர்களா?",
+  "question_2": "எங்கள் தயாரிப்பு தரத்தை நீங்கள் எவ்வாறு மதிப்பீடு செய்வீர்கள்?",
+  "option_very_good": "மிகவும் சிறந்தது",
+  "option_good": "சிறந்தது",
+  "option_average": "சராசரி",
+  "option_very_bad": "மிகவும் மோசமானது",
+  "question_3": "எங்களை மற்றவர்களுக்கு பரிந்துரைப்பீர்களா?",
+  "next_button_title": "அடுத்தது",
+  "yes_button_title": "ஆம்",
+  "no_button_title": "இல்லை",
+  "answer_questions_prompt": "தயவுசெய்து கீழே உள்ள கேள்விகளுக்கு பதிலளிக்கவும்:",
+
+  "exit_survey": "Exit Survey",
+  "please_specify": "தயவுசெய்து குறிப்பிடவும்",
+  "continue_survey": "Continue Survey",
+  "exit_survey_reason_prompt": "நீங்கள் சர்வேவை மத்தியில்நிறுத்த விரும்புகிறீர்களா?\nதயவுசெய்து காரணம் தெரிவிக்கவும்",
+  "reason_refused_to_speak": "வாக்காளர் பேச மறுக்கிறார்",
+  "reason_not_available": "வாக்காளர் போய்விட்டார் / நேரமில்லை",
+  "reason_wrong_or_duplicate": "தவறான வாக்காளர் / duplicate",
+  "reason_technical_issue": "தொழில்நுட்ப பிரச்சனை",
+  "reason_other": "பிற",
+
+  "survey_completed_en": "Survey Completed Successfully",
+  "survey_completed_ta": "சர்வே வெற்றிகரமாக முடிந்தது",
+  "back_to_dashboard": "Back to Dashboard",
+  "right_polls": "Right Polls",
+  "location_off_en": "📍 You have turned off location.\nPlease turn it on to use the app.",
+  "location_off_ta": "📍 நீங்கள் உங்கள் இடம் (Location)\nசேவையை அணைத்து விட்டீர்கள்.\nசேவையை பயன்படுத்த, தயவுசெய்து அதை இயக்கவும்.",
+  "enable_location": "Enable Location",
+  "contact_support": "Contact Support"
+
+
+}
